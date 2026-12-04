@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-11-16",
+  "genere_le": "2026-12-03",
   "pages": [
     {
       "id": "index",
@@ -55,6 +55,11 @@
       "id": "benchmark",
       "titre": "Benchmark États-Unis",
       "fichier": "benchmark-usa.html"
+    },
+    {
+      "id": "brief",
+      "titre": "Brief-moi",
+      "fichier": "brief.html"
     }
   ],
   "entrees": [
@@ -931,6 +936,159 @@
       "statut": "téléchargée automatiquement lors de la mise à jour des données"
     },
     {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de franceinfo",
+      "producteur": "www.francetvinfo.fr",
+      "url": "https://www.francetvinfo.fr/titres.rss",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de France 24",
+      "producteur": "www.france24.com",
+      "url": "https://www.france24.com/fr/rss",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de RFI",
+      "producteur": "www.rfi.fr",
+      "url": "https://www.rfi.fr/fr/rss",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de Public Sénat",
+      "producteur": "www.publicsenat.fr",
+      "url": "https://www.publicsenat.fr/feed",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de LCP Assemblée nationale",
+      "producteur": "lcp.fr",
+      "url": "https://lcp.fr/rss.xml",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de Le Parisien",
+      "producteur": "feeds.leparisien.fr",
+      "url": "https://feeds.leparisien.fr/leparisien/rss",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de Le Monde",
+      "producteur": "www.lemonde.fr",
+      "url": "https://www.lemonde.fr/rss/une.xml",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de Courrier international",
+      "producteur": "www.courrierinternational.com",
+      "url": "https://www.courrierinternational.com/feed/all/rss.xml",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de Le Figaro",
+      "producteur": "www.lefigaro.fr",
+      "url": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de Le JDD",
+      "producteur": "www.lejdd.fr",
+      "url": "https://www.lejdd.fr/rss.xml",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de La Tribune",
+      "producteur": "www.latribune.fr",
+      "url": "https://www.latribune.fr/rss/rubriques/actualite.html",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de Ouest-France",
+      "producteur": "www.ouest-france.fr",
+      "url": "https://www.ouest-france.fr/rss/une",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de La Croix",
+      "producteur": "www.la-croix.com",
+      "url": "https://www.la-croix.com/RSS",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de L'Humanité",
+      "producteur": "www.humanite.fr",
+      "url": "https://www.humanite.fr/feed",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de Libération",
+      "producteur": "www.liberation.fr",
+      "url": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de Mediapart",
+      "producteur": "www.mediapart.fr",
+      "url": "https://www.mediapart.fr/articles/feed",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
+      "page": "brief",
+      "type": "api",
+      "titre": "Flux RSS de Reporterre",
+      "producteur": "reporterre.net",
+      "url": "https://reporterre.net/spip.php?page=backend",
+      "niveau": "D",
+      "statut": "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)"
+    },
+    {
       "page": "medias",
       "type": "document",
       "titre": "Ministère de la Culture, aides à la presse : classement des titres aidés (2015-2023, maj 18 août 2026)",
@@ -1282,6 +1440,123 @@
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054930933",
       "niveau": "V",
       "statut": "cité (texte lu le 20 oct. 2026)"
+    },
+    {
+      "page": "oct17",
+      "type": "document",
+      "titre": "franceinfo, « Mobilisation du 5 novembre : la déambulation des cortèges déclarés s'est globalement bien déroulée, rapporte le ministère de l'Intérieur, qui fait état de 448 interpellations »",
+      "producteur": "www.franceinfo.fr",
+      "url": "https://www.franceinfo.fr/societe/manifestations/direct-greve-du-5-novembre-plus-de-250-actions-annoncees-dans-toute-la-france-selon-une-carte-de-la-ggt_8268827.html",
+      "niveau": "S",
+      "statut": "cité (suite lue le 4 déc. 2026)"
+    },
+    {
+      "page": "oct17",
+      "type": "document",
+      "titre": "ICI, « Grève du 5 novembre : près de 1,6 million de manifestants en France selon la CGT, 575 000 selon le gouvernement »",
+      "producteur": "www.ici.fr",
+      "url": "https://www.ici.fr/infos/economie-social/direct-greve-du-5-novembre-les-syndicats-dans-la-rue-ce-jeudi-pour-les-salaires-et-contre-la-vie-chere-7257620",
+      "niveau": "S",
+      "statut": "cité (suite lue le 4 déc. 2026)"
+    },
+    {
+      "page": "oct17",
+      "type": "document",
+      "titre": "Force ouvrière, appel intersyndical de la fonction publique à la grève du 1er décembre (20 novembre 2026)",
+      "producteur": "www.force-ouvriere.fr",
+      "url": "https://www.force-ouvriere.fr/IMG/pdf/2026.11.20_-_isfp_-_appel_1er_decembre_002_.pdf",
+      "niveau": "V",
+      "statut": "cité (suite lue le 4 déc. 2026)"
+    },
+    {
+      "page": "oct17",
+      "type": "document",
+      "titre": "Ouest-France, « Grève du 1er décembre : nouvelle journée de mobilisation organisée par les syndicats en France, avec une participation en baisse »",
+      "producteur": "www.ouest-france.fr",
+      "url": "https://www.ouest-france.fr/economie/greve/en-images-greve-du-1er-decembre-nouvelle-journee-de-mobilisation-organisee-par-les-syndicats-en-france-avec-une-participation-en-baisse-5227eb0a-edaa-11f1-abac-4b71c6510ef6",
+      "niveau": "S",
+      "statut": "cité (suite lue le 4 déc. 2026)"
+    },
+    {
+      "page": "oct17",
+      "type": "document",
+      "titre": "France Actus, « Grève du 1er décembre : 5,8 millions d'agents appelés, et cette fois le privé est invité »",
+      "producteur": "www.franceactus.info",
+      "url": "https://www.franceactus.info/news/greve-1er-decembre-2026-fonction-publique/",
+      "niveau": "S",
+      "statut": "cité (suite lue le 4 déc. 2026)"
+    },
+    {
+      "page": "oct17",
+      "type": "document",
+      "titre": "L'Étudiant, « Blocus des lycées : les universités rejoignent le mouvement, plus d'un tiers des facs bloquées selon l'Union étudiante »",
+      "producteur": "www.letudiant.fr",
+      "url": "https://www.letudiant.fr/lifestyle/engagement-et-vie-associative/article/blocus-des-lycees-les-universites-rejoignent-le-mouvement-plus-d-un-tiers-des-facs-bloquees-selon-l-union-etudiante.html",
+      "niveau": "S",
+      "statut": "cité (suite lue le 4 déc. 2026)"
+    },
+    {
+      "page": "oct17",
+      "type": "document",
+      "titre": "France 3 Pays de la Loire, « Blocage de l'université de Nantes : maintien de la mobilisation avec ou sans blocus, reprise des cours, les étudiants divisés lors de la consultation en ligne »",
+      "producteur": "france3-regions.franceinfo.fr",
+      "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/blocage-de-l-universite-de-nantes-maintien-de-la-mobilisation-avec-ou-sans-blocus-reprise-des-cours-les-etudiants-divises-lors-de-la-consultation-en-ligne-3458789.html",
+      "niveau": "S",
+      "statut": "cité (suite lue le 4 déc. 2026)"
+    },
+    {
+      "page": "oct17",
+      "type": "document",
+      "titre": "ICI, « Les étudiants de l'Université de Poitiers votent la poursuite de la mobilisation et des blocus »",
+      "producteur": "www.ici.fr",
+      "url": "https://www.ici.fr/nouvelle-aquitaine/vienne-86/poitiers/les-etudiants-de-l-universite-de-poitiers-votent-la-poursuite-de-la-mobilisation-et-des-blocus-5918470",
+      "niveau": "S",
+      "statut": "cité (suite lue le 4 déc. 2026)"
+    },
+    {
+      "page": "oct17",
+      "type": "document",
+      "titre": "LCP, « Mobilisation du 17 octobre : des lycéens aux gilets jaunes, qui appelle à manifester »",
+      "producteur": "lcp.fr",
+      "url": "https://lcp.fr/actualites/mobilisation-du-17-octobre-des-lyceens-aux-gilets-jaunes-qui-appelle-a-manifester-et",
+      "niveau": "S",
+      "statut": "cité (suite lue le 4 déc. 2026)"
+    },
+    {
+      "page": "oct17",
+      "type": "document",
+      "titre": "Euronews, « France : manifestations, les gilets jaunes disent venir en soutien du mouvement lycéen » (18 octobre 2026)",
+      "producteur": "fr.euronews.com",
+      "url": "https://fr.euronews.com/2026/10/18/france-manifestations-les-gilets-jaunes-disent-venir-en-soutien-du-mouvement-lyceen",
+      "niveau": "S",
+      "statut": "cité (suite lue le 4 déc. 2026)"
+    },
+    {
+      "page": "oct17",
+      "type": "document",
+      "titre": "Ouest-France, « Manifestation du 17 octobre en Sarthe : barrages filtrants et retour des gilets jaunes, peu d'actions ce samedi matin »",
+      "producteur": "www.ouest-france.fr",
+      "url": "https://www.ouest-france.fr/societe/manifestation/manifestation-du-17-octobre-en-sarthe-barrages-filtrants-et-retour-des-gilets-jaunes-peu-dactions-ce-samedi-matin-1f5f57aa-c97c-11f1-ad87-e24a1a2986e9",
+      "niveau": "S",
+      "statut": "cité (suite lue le 4 déc. 2026)"
+    },
+    {
+      "page": "oct17",
+      "type": "document",
+      "titre": "17octobregiletjaune.net, site d'appel à la mobilisation (chiffres des organisateurs)",
+      "producteur": "17octobregiletjaune.net",
+      "url": "https://17octobregiletjaune.net/",
+      "niveau": "A",
+      "statut": "cité (suite lue le 4 déc. 2026)"
+    },
+    {
+      "page": "oct17",
+      "type": "document",
+      "titre": "Wikipédia, « Manifestations du 17 octobre 2026 en France » (compilation de sources de presse, lue le 4 décembre 2026)",
+      "producteur": "fr.wikipedia.org",
+      "url": "https://fr.wikipedia.org/wiki/Manifestations_du_17_octobre_2026",
+      "niveau": "S",
+      "statut": "cité (suite lue le 4 déc. 2026)"
     },
     {
       "page": "forces",
@@ -3872,9 +4147,9 @@
     }
   ],
   "totaux": {
-    "api": 20,
+    "api": 37,
     "jeu": 44,
-    "document": 199,
+    "document": 212,
     "reference": 160
   }
 }

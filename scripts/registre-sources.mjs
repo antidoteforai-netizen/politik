@@ -22,6 +22,7 @@ const PAGES = [
   { id: "comparer", titre: "Comparer deux candidats", fichier: "comparer-2027.html" },
   { id: "demarches", titre: "Que faire ? Démarches et droits", fichier: "demarches.html" },
   { id: "benchmark", titre: "Benchmark États-Unis", fichier: "benchmark-usa.html" },
+  { id: "brief", titre: "Brief-moi", fichier: "brief.html" },
 ];
 const entrees = [];
 const add = e => { const key = (e.url || e.titre).toLowerCase(); if (!entrees.some(x => x.page === e.page && (x.url || x.titre).toLowerCase() === key)) entrees.push(e); };
@@ -45,6 +46,9 @@ for (const m of py.matchAll(/\ndef (\w+)\(\):([\s\S]*?)(?=\ndef |\n# ---|$)/g)) 
 const aides = read("scripts/fetch-aides-presse.py");
 for (const [nom, re] of [["Ministère de la Culture, titres de presse aidés (CSV)", /TITRES = "([^"]+)"/], ["Ministère de la Culture, groupes de presse aidés (CSV)", /GROUPES = "([^"]+)"/]]) add({ page: "medias", type: "api", titre: nom, producteur: "static.data.gouv.fr", url: aides.match(re)[1], niveau: "V", statut: "téléchargée automatiquement lors de la mise à jour des données" });
 
+// 2 bis. Page Brief-moi : un flux RSS public par média du catalogue.
+for (const m of JSON.parse(read("data/flux-medias.json")).medias) add({ page: "brief", type: "api", titre: "Flux RSS de " + m.nom, producteur: new URL(m.flux).hostname, url: m.flux, niveau: "D", statut: "lu automatiquement lors de la mise à jour des données (titres, liens, extraits)" });
+
 // 3. Page médias : SOURCES (titre, url, niveau).
 const medias = read("dashboard/medias.html");
 for (const [titre, url, niveau] of evalArray(block(medias, "const SOURCES=[", "\n];"))) add({ page: "medias", type: url ? (/data\.gouv|\.pdf|vivendi|louishachette|ticker\.app|episciences/.test(url) ? "document" : "reference") : "reference", titre, url, niveau, statut: "cité" });
@@ -59,6 +63,9 @@ add({ page: "forces", type: "document", titre: "Réponses ministérielles et que
 const oct17 = read("dashboard/17-octobre-2026.html");
 const oSrc = [...oct17.matchAll(/const SRC_(\w+)=\{t:"([^"]+)",u:"([^"]+)"\}/g)];
 for (const m of oSrc) add({ page: "oct17", type: "document", titre: m[2], producteur: new URL(m[3]).host, url: m[3], niveau: "V", statut: "cité (texte lu le 20 oct. 2026)" });
+
+const oSuite = [...oct17.matchAll(/const SUITE_(\w+)=\{t:"([^"]+)",u:"([^"]+)",n:"(\w)"\}/g)];
+for (const m of oSuite) add({ page: "oct17", type: "document", titre: m[2], producteur: new URL(m[3]).host, url: m[3], niveau: m[4], statut: "cité (suite lue le 4 déc. 2026)" });
 
 const sp = JSON.parse(read("data/sources-police.json"));
 for (const s of sp.sources) add({ page: "forces", type: s.categorie === "O" ? "document" : "reference", titre: `${s.id} · ${s.titre}`, producteur: new URL(s.url).host, url: s.url, niveau: s.niveau, statut: "cité (index de la synthèse du 20 oct. 2026, " + s.nature + ")" });

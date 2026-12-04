@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brief-moi : un prompt pour vous informer avec votre agent IA · Politik</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#141A2B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="politik.css">
+<!--SEO-->
+<meta name="description" content="Choisissez vos médias, copiez le prompt et collez-le dans Claude, ChatGPT ou Mistral : un résumé de l'actualité qui cite ses sources et montre les désaccords.">
+<link rel="canonical" href="https://politik-eta.vercel.app/brief.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:site_name" content="Politik">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brief-moi : un prompt pour vous informer avec votre agent IA · Politik">
+<meta property="og:description" content="Choisissez vos médias, copiez le prompt et collez-le dans Claude, ChatGPT ou Mistral : un résumé de l'actualité qui…">
+<meta property="og:url" content="https://politik-eta.vercel.app/brief.html">
+<meta property="og:image" content="https://politik-eta.vercel.app/og-politik.png?v=20261021">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Politik : comprendre les données publiques de la France. Buste de la République en caractères ASCII sur fond Bleu France.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Brief-moi : un prompt pour vous informer avec votre agent IA · Politik">
+<meta name="twitter:description" content="Choisissez vos médias, copiez le prompt et collez-le dans Claude, ChatGPT ou Mistral : un résumé de l'actualité qui…">
+<meta name="twitter:image" content="https://politik-eta.vercel.app/og-politik.png?v=20261021">
+<meta name="twitter:image:alt" content="Politik : comprendre les données publiques de la France. Buste de la République en caractères ASCII sur fond Bleu France.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://politik-eta.vercel.app/#site","name":"Politik","url":"https://politik-eta.vercel.app/","inLanguage":"fr","description":"Une page par ministère, des états des lieux sourcés et des dossiers décryptés : fraude, police, cybersécurité, médias. Chaque chiffre dit d'où il vient."},{"@type":"WebPage","@id":"https://politik-eta.vercel.app/brief.html#page","url":"https://politik-eta.vercel.app/brief.html","name":"Brief-moi : un prompt pour vous informer avec votre agent IA · Politik","description":"Choisissez vos médias, copiez le prompt et collez-le dans Claude, ChatGPT ou Mistral : un résumé de l'actualité qui cite ses sources et montre les désaccords.","inLanguage":"fr","isPartOf":{"@id":"https://politik-eta.vercel.app/#site"},"dateModified":"2026-12-03","primaryImageOfPage":{"@type":"ImageObject","url":"https://politik-eta.vercel.app/og-politik.png?v=20261021"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://politik-eta.vercel.app/"},{"@type":"ListItem","position":2,"name":"Brief-moi : un prompt pour vous informer avec votre agent IA","item":"https://politik-eta.vercel.app/brief.html"}]}]}</script>
+<!--/SEO-->
+</head>
+<body>
+<nav class="nav" aria-label="Pages Politik">
+  <div class="wrap">
+    <a class="brand" href="index.html" style="display:inline-flex;align-items:center;gap:8px"><svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="15" fill="#141A2B"/><rect x="19" y="14" width="8" height="36" rx="4" fill="#fff"/><circle cx="35" cy="26" r="10.5" fill="none" stroke="#fff" stroke-width="8"/><circle cx="35" cy="26" r="3.6" fill="#7A9BEC"/></svg><span style="color:inherit">Politik<span>.</span></span></a>
+    <ul><li><a href="gouvernement.html" title="Le Gouvernement : ministères, ministres, actualité en bref">Gouvernement</a></li><li><a href="fraude-sociale.html" title="Fraude sociale">Fraude</a></li><li><a href="medias.html" title="Qui possède les médias">Médias</a></li><li><a href="forces.html" title="Forces de l'ordre : police et gendarmerie">Police</a></li><li><a href="cybersecurite.html" title="Cybersécurité de l'État">Cyber</a></li><li><a href="17-octobre-2026.html" title="Le 17 octobre 2026">17 octobre</a></li><li><a href="presidentielle-2027.html" class="here" aria-current="page" title="Présidentielle 2027">Élection</a></li><li><a href="secteurs.html" title="Comment va la France">France</a></li><li><a href="benchmark-usa.html" title="Benchmark États-Unis">États-Unis</a></li><li><a href="donnees.html" title="Sources et données">Sources</a></li></ul>
+    
+  </div>
+</nav>
+
+<header class="hero wrap">
+<h1>Informez-vous correctement, avec l'agent IA de votre choix</h1>
+  <p class="lede">Choisissez vos médias, copiez le prompt, collez-le dans Claude, ChatGPT, Mistral ou n'importe quel agent : il reçoit les titres du jour de chaque média, avec leurs liens, et vous fait un résumé qui cite ses sources et montre où elles se contredisent.</p>
+  <ol class="etapes" aria-label="Trois étapes"><li><b>1</b> Choisir les médias</li><li><b>2</b> Choisir la longueur</li><li><b>3</b> Copier le prompt</li></ol>
+</header>
+
+<main class="wrap">
+<section id="medias" aria-labelledby="h-medias">
+  <div class="sec-head"><h2 id="h-medias">1. Vos médias</h2><p>Un clic sur un raccourci suffit, ou cochez titre par titre.</p></div>
+  <div class="raccourcis" role="group" aria-label="Raccourcis de sélection" id="raccourcis"></div>
+  <p class="compte" id="compte" role="status" aria-live="polite"></p>
+  <div id="liste"></div>
+</section>
+
+<section id="reglages" aria-labelledby="h-reglages">
+  <div class="sec-head"><h2 id="h-reglages">2. La longueur du résumé</h2></div>
+  <div class="formats" role="radiogroup" aria-label="Longueur du résumé" id="formats"></div>
+  <div class="options">
+    <label class="champ"><span>Un sujet précis (facultatif)</span><input id="mot" type="search" autocomplete="off" spellcheck="false" placeholder="par exemple : budget, retraites, Ukraine"></label>
+    <label class="coche"><input type="checkbox" id="avec-flux"> Ajouter les adresses des flux, pour un agent qui peut ouvrir des pages web</label>
+    <label class="coche"><input type="checkbox" id="avec-prop" checked> Indiquer qui possède chaque média</label>
+  </div>
+</section>
+
+<section id="prompt-section" aria-labelledby="h-prompt">
+  <div class="sec-head"><h2 id="h-prompt">3. Votre prompt</h2><p id="etat-prompt" role="status" aria-live="polite"></p></div>
+  <div class="actions"><button type="button" class="btn-pri" id="copier">Copier le prompt</button><button type="button" class="btn-sec" id="telecharger">Télécharger en .txt</button></div>
+  <label class="sr-only" for="prompt">Prompt à coller dans votre agent</label>
+  <textarea id="prompt" readonly rows="16"></textarea>
+  <p class="small muted" id="fraicheur"></p>
+</section>
+
+<section id="methode" aria-labelledby="h-meth">
+  <div class="sec-head"><h2 id="h-meth">Ce que Politik fait, et ce qu'il refuse de faire</h2></div>
+  <div class="card"><ul class="regles">
+    <li>Politik ne garde de chaque article que le titre, le lien, la date et l'extrait que le média publie dans son flux RSS pour être repris. Le texte complet reste chez le média : le prompt donne le lien pour le lire.</li>
+    <li>Le prompt demande à l'agent de ne rien ajouter qui ne figure pas dans ces titres, de nommer le média pour chaque information et de dire quand les sources se contredisent ou qu'un sujet n'est traité que par un seul titre.</li>
+    <li>Le propriétaire d'un média est indiqué pour que vous sachiez d'où parle chaque source (rattachement de la page <a href="medias.html">Qui possède les médias</a>). Le prompt interdit à l'agent d'en déduire une orientation éditoriale.</li>
+    <li>Un résumé écrit par une IA peut se tromper : les liens sont là pour vérifier. Les Échos, Marianne, Sud Ouest et La Voix du Nord n'ont pas de flux accessible, ils sont donc absents.</li>
+    <li>Rien ne quitte votre navigateur : la sélection, le filtre et le prompt se construisent sur cette page, sans compte ni envoi de données.</li>
+  </ul></div>
+</section>
+</main>
+<section class="wrap" id="donnees-page" data-page="brief" style="margin-top:8px"></section>
+<footer class="wrap"><p>Politik · titres, liens et extraits publiés par les médias dans leurs flux RSS.</p></footer>
+
+<style>
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.etapes{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:0}
+.etapes li{display:flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:600;font-size:.95rem}
+.etapes b{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--paper);font-family:var(--font-mono);font-size:.82rem}
+.raccourcis{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.raccourcis button,.formats button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
+.raccourcis button[aria-pressed="true"],.formats button[aria-checked="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.raccourcis button:focus-visible,.formats button:focus-visible,.btn-pri:focus-visible,.btn-sec:focus-visible,.m-check:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+.compte{margin:0 0 14px;color:var(--ink-2);font-weight:600}
+#liste{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;align-items:start}
+#liste .fam.large{grid-column:1/-1}
+.fam{margin:0;padding:14px 16px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.fam legend{padding:0 6px;font-family:var(--font-mono);font-size:.78rem;letter-spacing:.06em;text-transform:none;color:var(--ink-2)}
+.fam-liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:8px}
+.m-check{display:flex;align-items:center;gap:10px;min-height:48px;padding:6px 12px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;background:var(--paper)}
+.m-check:has(input:checked){border-color:var(--accent-ink);background:var(--accent-soft)}
+.m-check input{width:20px;height:20px;accent-color:var(--accent-ink);flex:none}
+.m-check b{font-weight:600}
+.m-check small{display:block;color:var(--ink-3);font-size:.78rem}
+.formats{display:flex;flex-wrap:wrap;gap:8px}
+.options{display:grid;gap:12px;margin-top:16px;max-width:640px}
+.champ{display:grid;gap:6px;font-weight:600}
+.champ input{font:inherit;min-height:46px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)}
+.champ input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.coche{display:flex;align-items:flex-start;gap:10px;line-height:1.4}
+.coche input{width:20px;height:20px;margin-top:1px;accent-color:var(--accent-ink);flex:none}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.btn-pri,.btn-sec{font:inherit;font-weight:700;min-height:50px;padding:0 24px;border-radius:12px;cursor:pointer}
+.btn-pri{border:0;background:var(--accent-ink);color:#fff}
+.btn-sec{border:1.5px solid var(--accent-ink);background:transparent;color:var(--accent-ink)}
+#prompt{width:100%;box-sizing:border-box;font-family:var(--font-mono);font-size:.82rem;line-height:1.55;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);resize:vertical;min-height:320px}
+.regles{margin:0;padding-left:20px;display:grid;gap:10px;line-height:1.55}
+@media (max-width:640px){.btn-pri,.btn-sec{flex:1 1 100%}}
+</style>
+
+<script src="flux.js"></script>
+<script>
+const F = window.FLUX || {familles:{},catalogue:[],medias:{}};
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const CAT = F.catalogue || [];
+const FORMATS = [
+  {id:"court", nom:"Synthétique", n:6, consigne:"Fais un résumé synthétique : une dizaine de lignes au plus, les 5 à 7 sujets qui comptent le plus aujourd'hui, une phrase par sujet, chacun suivi des médias qui en parlent entre parenthèses."},
+  {id:"long", nom:"Développé", n:15, consigne:"Fais un résumé développé : regroupe les articles par sujet, puis pour chaque sujet donne (1) ce qui est établi, (2) ce que dit chaque média, un par un, (3) les différences d'angle ou de chiffres entre eux, (4) ce qui n'est pas dit ou pas encore connu. Termine par la liste des liens utiles à lire en entier."}
+];
+let sel = new Set(), fmt = "court";
+try{ const s = JSON.parse(localStorage.getItem("politik-brief")||"null"); if(s){ sel = new Set((s.sel||[]).filter(id=>CAT.some(m=>m.id===id))); if(FORMATS.some(f=>f.id===s.fmt)) fmt = s.fmt; } }catch(e){}
+if(!sel.size) sel = new Set(CAT.map(m=>m.id));
+const save = () => { try{ localStorage.setItem("politik-brief", JSON.stringify({sel:[...sel], fmt})); }catch(e){} };
+
+const parFamille = () => { const o = {}; CAT.forEach(m => (o[m.famille] = o[m.famille] || []).push(m)); return o; };
+const unParFamille = () => Object.values(parFamille()).map(l => (l.find(m => (F.medias[m.id]||{}).articles?.length) || l[0]).id);
+const PRESETS = [
+  ["tous","Tous les médias", () => CAT.map(m=>m.id)],
+  ["pluriel","Un média par famille de propriétaire", unParFamille],
+  ["public","Service public", () => CAT.filter(m=>m.famille==="public").map(m=>m.id)],
+  ["indep","Indépendants", () => CAT.filter(m=>["independants","humanite"].includes(m.famille)).map(m=>m.id)],
+  ["aucun","Tout décocher", () => []]
+];
+const memes = (a,b) => a.size===b.length && b.every(x=>a.has(x));
+
+function renderListe(){
+  const g = parFamille();
+  $("#liste").innerHTML = Object.keys(F.familles).filter(k=>g[k]).map(k => `<fieldset class="fam${g[k].length>3?" large":""}"><legend>${esc(F.familles[k])}</legend><div class="fam-liste">${g[k].map(m => {
+    const n = ((F.medias[m.id]||{}).articles||[]).length;
+    return `<label class="m-check"><input type="checkbox" data-id="${esc(m.id)}" ${sel.has(m.id)?"checked":""}><span><b>${esc(m.nom)}</b><small>${n} articles lus</small></span></label>`;
+  }).join("")}</div></fieldset>`).join("");
+}
+function renderRaccourcis(){
+  $("#raccourcis").innerHTML = PRESETS.map(([k,l,f]) => `<button type="button" data-p="${k}" aria-pressed="${memes(sel,f())}">${esc(l)}</button>`).join("");
+  $("#formats").innerHTML = FORMATS.map(f => `<button type="button" role="radio" data-f="${f.id}" aria-checked="${fmt===f.id}">${esc(f.nom)}</button>`).join("");
+  $("#compte").textContent = sel.size ? `${sel.size} média${sel.size>1?"s":""} sélectionné${sel.size>1?"s":""} sur ${CAT.length}` : "Aucun média sélectionné";
+}
+const dateFR = iso => iso ? new Date(iso).toLocaleDateString("fr-FR",{day:"numeric",month:"short"}) : "";
+function construire(){
+  const f = FORMATS.find(x=>x.id===fmt), mot = $("#mot").value.trim().toLowerCase(), prop = $("#avec-prop").checked, flux = $("#avec-flux").checked;
+  const blocs = []; let total = 0;
+  CAT.filter(m=>sel.has(m.id)).forEach(m => {
+    let a = ((F.medias[m.id]||{}).articles||[]);
+    if(mot) a = a.filter(x => (x.t+" "+x.x).toLowerCase().includes(mot));
+    a = a.slice(0, f.n);
+    if(!a.length) return;
+    total += a.length;
+    const ent = `## ${m.nom}` + (prop ? ` — propriétaire : ${F.familles[m.famille]}` : "") + (flux ? `\nFlux : ${m.flux}` : "");
+    blocs.push(ent + "\n" + a.map(x => `- ${dateFR(x.d)} · ${x.t}${(f.id==="long"&&x.x)?" — "+x.x:""} <${x.u}>`).join("\n"));
+  });
+  const lu = F.lu_le ? new Date(F.lu_le).toLocaleString("fr-FR",{dateStyle:"long",timeStyle:"short"}) : "date inconnue";
+  const txt = [
+`Tu es un assistant qui aide à s'informer sur l'actualité française et internationale. Voici les derniers articles publiés par ${blocs.length} média${blocs.length>1?"s":""}, lus dans leurs flux RSS publics le ${lu}${mot?`, filtrés sur « ${mot} »`:""}.`,
+"",
+"RÈGLES",
+"- Appuie-toi uniquement sur les titres et extraits ci-dessous. N'ajoute aucun fait venu d'ailleurs ; si une information manque, écris « non précisé dans ces articles ».",
+"- Pour chaque information, nomme le ou les médias qui la rapportent, et recopie le lien pour qu'on puisse vérifier.",
+"- Distingue ce qui est un fait rapporté, ce qui est une déclaration attribuée à quelqu'un, et ce qui est une opinion ou un commentaire.",
+"- Quand deux médias se contredisent ou ne retiennent pas le même angle, montre-le côte à côte sans trancher. Signale aussi les sujets traités par un seul média.",
+"- N'en déduis jamais l'orientation d'un média à partir de son propriétaire : l'indication sert seulement à situer la source.",
+"- Réponds en français, sur un ton neutre, sans formule d'introduction ni de conclusion.",
+"",
+"CE QUE JE VEUX",
+f.consigne,
+"",
+"ARTICLES",
+"",
+blocs.length ? blocs.join("\n\n") : "(aucun article ne correspond à la sélection)"
+  ].join("\n");
+  return {txt, total, nb: blocs.length};
+}
+function renderPrompt(){
+  const r = construire(); $("#prompt").value = r.txt;
+  $("#etat-prompt").textContent = r.total ? `${r.total} articles de ${r.nb} médias, environ ${Math.round(r.txt.length/4).toLocaleString("fr-FR")} jetons.` : "Rien à envoyer : choisissez au moins un média ou changez de sujet.";
+  $("#copier").disabled = $("#telecharger").disabled = !r.total;
+  const age = F.lu_le ? (Date.now()-new Date(F.lu_le))/36e5 : 1e9;
+  $("#fraicheur").textContent = F.lu_le ? `Flux lus le ${new Date(F.lu_le).toLocaleString("fr-FR",{dateStyle:"long",timeStyle:"short"})}.` + (age>72 ? " Cette lecture a plus de trois jours : les titres peuvent être dépassés." : "") : "";
+}
+function tout(){ renderRaccourcis(); renderPrompt(); save(); }
+document.addEventListener("change", e => {
+  if(e.target.matches(".m-check input")){ e.target.checked ? sel.add(e.target.dataset.id) : sel.delete(e.target.dataset.id); tout(); }
+  else if(e.target.matches("#avec-flux,#avec-prop")) renderPrompt();
+});
+document.addEventListener("input", e => { if(e.target.id==="mot") renderPrompt(); });
+document.addEventListener("click", async e => {
+  const p = e.target.closest("[data-p]"), f = e.target.closest("[data-f]");
+  if(p){ sel = new Set(PRESETS.find(x=>x[0]===p.dataset.p)[2]()); renderListe(); tout(); }
+  else if(f){ fmt = f.dataset.f; tout(); }
+  else if(e.target.id==="copier"){
+    try{ await navigator.clipboard.writeText($("#prompt").value); }catch(err){ $("#prompt").select(); document.execCommand("copy"); }
+    const b = e.target; b.textContent = "Copié, à coller dans votre agent"; setTimeout(()=>b.textContent="Copier le prompt", 2600);
+  } else if(e.target.id==="telecharger"){
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([$("#prompt").value],{type:"text/plain;charset=utf-8"}));
+    a.download = "brief-politik-" + new Date().toISOString().slice(0,10) + ".txt"; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href), 1000);
+  }
+});
+renderListe(); tout();
+</script>
+<script src="donnees.js"></script>
+<script src="acronymes.js"></script>
+<script src="gouvernement.js"></script>
+<script src="entete.js"></script>
+<script src="sommaire.js"></script>
+<script src="structure.js"></script>
+<script src="legende.js"></script>
+<script src="mesure.js"></script>
+</body>
+</html>

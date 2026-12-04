@@ -1,0 +1,34 @@
+{
+  "note": "Catalogue des flux RSS publics. La famille reprend le rattachement de la page « Qui possède les médias » (data/aides-presse.json, scripts/fetch-aides-presse.py) ; « Service public » désigne un média financé et contrôlé par l'État ou le Parlement. Les Échos, Marianne, Sud Ouest et La Voix du Nord n'ont pas de flux lisible sans navigateur (erreur 403) : ils sont absents.",
+  "familles": {
+    "public": "Service public",
+    "arnault": "Arnault (LVMH)",
+    "monde": "Niel, Pigasse, Křetínský (Le Monde)",
+    "dassault": "Dassault (Le Figaro)",
+    "bollore": "Bolloré",
+    "saade": "Saadé (CMA CGM)",
+    "hutin": "Famille Hutin (Ouest-France)",
+    "bayard": "Bayard (congrégation)",
+    "humanite": "L'Humanité (société des lecteurs)",
+    "independants": "Indépendants et associatifs"
+  },
+  "medias": [
+    {"id": "franceinfo", "nom": "franceinfo", "famille": "public", "site": "https://www.francetvinfo.fr", "flux": "https://www.francetvinfo.fr/titres.rss"},
+    {"id": "france24", "nom": "France 24", "famille": "public", "site": "https://www.france24.com/fr/", "flux": "https://www.france24.com/fr/rss"},
+    {"id": "rfi", "nom": "RFI", "famille": "public", "site": "https://www.rfi.fr/fr/", "flux": "https://www.rfi.fr/fr/rss"},
+    {"id": "publicsenat", "nom": "Public Sénat", "famille": "public", "site": "https://www.publicsenat.fr", "flux": "https://www.publicsenat.fr/feed"},
+    {"id": "lcp", "nom": "LCP Assemblée nationale", "famille": "public", "site": "https://lcp.fr", "flux": "https://lcp.fr/rss.xml"},
+    {"id": "leparisien", "nom": "Le Parisien", "famille": "arnault", "site": "https://www.leparisien.fr", "flux": "https://feeds.leparisien.fr/leparisien/rss"},
+    {"id": "lemonde", "nom": "Le Monde", "famille": "monde", "site": "https://www.lemonde.fr", "flux": "https://www.lemonde.fr/rss/une.xml"},
+    {"id": "courrierint", "nom": "Courrier international", "famille": "monde", "site": "https://www.courrierinternational.com", "flux": "https://www.courrierinternational.com/feed/all/rss.xml"},
+    {"id": "lefigaro", "nom": "Le Figaro", "famille": "dassault", "site": "https://www.lefigaro.fr", "flux": "https://www.lefigaro.fr/rss/figaro_actualites.xml"},
+    {"id": "jdd", "nom": "Le JDD", "famille": "bollore", "site": "https://www.lejdd.fr", "flux": "https://www.lejdd.fr/rss.xml"},
+    {"id": "latribune", "nom": "La Tribune", "famille": "saade", "site": "https://www.latribune.fr", "flux": "https://www.latribune.fr/rss/rubriques/actualite.html"},
+    {"id": "ouestfrance", "nom": "Ouest-France", "famille": "hutin", "site": "https://www.ouest-france.fr", "flux": "https://www.ouest-france.fr/rss/une"},
+    {"id": "lacroix", "nom": "La Croix", "famille": "bayard", "site": "https://www.la-croix.com", "flux": "https://www.la-croix.com/RSS"},
+    {"id": "humanite", "nom": "L'Humanité", "famille": "humanite", "site": "https://www.humanite.fr", "flux": "https://www.humanite.fr/feed"},
+    {"id": "liberation", "nom": "Libération", "famille": "independants", "site": "https://www.liberation.fr", "flux": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml"},
+    {"id": "mediapart", "nom": "Mediapart", "famille": "independants", "site": "https://www.mediapart.fr", "flux": "https://www.mediapart.fr/articles/feed"},
+    {"id": "reporterre", "nom": "Reporterre", "famille": "independants", "site": "https://reporterre.net", "flux": "https://reporterre.net/spip.php?page=backend"}
+  ]
+}

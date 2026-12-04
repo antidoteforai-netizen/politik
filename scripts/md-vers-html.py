@@ -117,7 +117,7 @@ if items and items[0][0] == "h1":
         elif items[k][0] == "p" and not lede: lede = items[k][1]
         else: break
         k += 1
-    hero = [f'<header class="b-hero"><p class="b-eyebrow">Benchmark · États-Unis · 20 octobre 2026</p>{h1}{quote}<div class="b-lede">{lede}</div></header>']
+    hero = [f'<header class="b-hero">{h1}{quote}<div class="b-lede">{lede}</div></header>']
 for it in items[k:]:
     rest.append(it[1])
     if it[0] == "h2": sec.append((slug(it[2]), it[2]))
@@ -153,7 +153,7 @@ page = f"""<!doctype html>
 .doc p{{margin:8px 0;max-width:72ch;color:var(--ink-2)}}
 .doc code{{font-size:.9em;background:var(--surface-2);padding:1px 5px;border-radius:4px}}
 .b-hero{{position:relative;margin:6px 0 18px;padding:34px 36px 30px;border-radius:28px;border:1px solid var(--line);background:radial-gradient(110% 90% at 90% 0%,color-mix(in srgb,var(--accent) 8%,transparent),transparent 60%),linear-gradient(135deg,var(--surface),color-mix(in srgb,var(--accent-soft) 40%,var(--surface)))}}
-.b-eyebrow{{margin:0 0 10px;font-size:.74rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700;color:var(--ink-2)}}
+.b-eyebrow{{margin:0 0 10px;font-size:.74rem;text-transform:none;letter-spacing:.1em;font-weight:700;color:var(--ink-2)}}
 .b-hero h1{{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.1;margin:0 0 18px;max-width:20ch;text-wrap:balance}}
 .accroche{{margin:0 0 18px;padding:14px 18px;border-left:4px solid color-mix(in srgb,var(--accent) 60%,var(--surface));background:var(--surface);border-radius:0 14px 14px 0;max-width:62ch}}
 .accroche p{{margin:0;font-family:var(--font-display);font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.35;color:var(--ink);font-weight:600}}
@@ -167,7 +167,7 @@ page = f"""<!doctype html>
 .outil h3{{font-size:1.12rem;line-height:1.25}} .outil h3 a{{color:var(--ink);text-decoration-color:color-mix(in srgb,var(--accent) 50%,transparent);text-underline-offset:3px}} .outil h3 a:hover{{color:var(--accent-ink)}}
 .fiab{{display:flex;flex-wrap:wrap;gap:6px}} .niv{{display:inline-flex;align-items:center;gap:6px}} .niv small{{font-size:.76rem;color:var(--ink-2)}}
 .outil p{{margin:0;font-size:.92rem;line-height:1.5;color:var(--ink-2);max-width:none}}
-.outil .et{{display:block;margin-bottom:2px;font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;font-weight:800;color:var(--ink-3)}}
+.outil .et{{display:block;margin-bottom:2px;font-size:.68rem;text-transform:none;letter-spacing:.08em;font-weight:800;color:var(--ink-3)}}
 .outil .acts{{margin-top:auto;padding-top:4px;display:flex;flex-wrap:wrap;gap:8px}}
 .btn{{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1.5px solid color-mix(in srgb,var(--accent-ink) 45%,var(--line));background:var(--surface);color:var(--accent-ink);font-size:.86rem;font-weight:700;text-decoration:none;min-height:36px}}
 .btn:hover,.btn:focus-visible{{background:var(--accent-soft);border-color:var(--accent-ink);outline:none}} .btn:focus-visible{{outline:2px solid var(--accent);outline-offset:2px}}

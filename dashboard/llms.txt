@@ -2,7 +2,7 @@
 
 > Politik rassemble des données publiques françaises (Gouvernement, argent public, médias, police, cybersécurité) et indique pour chaque chiffre sa source, sa date et son niveau de fiabilité. Site en français, sans parti pris, sans cookie de suivi.
 
-Les chiffres portent une pastille : V (publié par l'institution), S (source secondaire), D (déclaration ou annonce), A (à vérifier). Les textes existent en deux niveaux de lecture : termes de l'État et Facile À Lire et à Comprendre (FALC). Les données chiffrées sont relancées tous les deux jours ; 21 acteurs sur 21 ont été relus sur leur site officiel le 2026-11-16.
+Les chiffres portent une pastille : V (publié par l'institution), S (source secondaire), D (déclaration ou annonce), A (à vérifier). Les textes existent en deux niveaux de lecture : termes de l'État et Facile À Lire et à Comprendre (FALC). Les données chiffrées sont relancées tous les deux jours ; 21 acteurs sur 21 ont été relus sur leur site officiel le 2026-12-03.
 
 ## Pages principales
 - [Accueil](https://politik-eta.vercel.app/): Une page par ministère, des états des lieux sourcés et des dossiers décryptés : fraude, police, cybersécurité, médias. Chaque chiffre dit d'où il vient.
@@ -12,9 +12,10 @@ Les chiffres portent une pastille : V (publié par l'institution), S (source sec
 - [Cybersécurité de l'État](https://politik-eta.vercel.app/cybersecurite.html): Le plan d'action de l'État contre les vols de données, les incidents de 2026 et le rapport de l'ANSSI sur la DGFiP, expliqués simplement.
 - [Comment va la France](https://politik-eta.vercel.app/secteurs.html): Quinze familles de sujets, du pouvoir d'achat à la sécurité : où en est la France, chiffre par chiffre, avec la source de chacun.
 - [Qui possède les médias](https://politik-eta.vercel.app/medias.html): À qui appartiennent les grands médias français, quels liens avec l'État, quelles aides publiques : un dossier sourcé, groupe par groupe.
-- [Le 17 octobre 2026](https://politik-eta.vercel.app/17-octobre-2026.html): Violences, dégradations, agents mobilisés et aides aux commerçants après le 17 octobre 2026 : qui dit quoi, et ce qui n'est pas encore chiffré.
+- [Le 17 octobre 2026](https://politik-eta.vercel.app/17-octobre-2026.html): Ce que disent les sources du 17 octobre 2026 et de la suite jusqu'au 4 décembre : grèves, étudiants, gilets jaunes, avec le niveau de confiance de chaque phrase.
 - [Présidentielle 2027](https://politik-eta.vercel.app/presidentielle-2027.html): Compte à rebours, candidats déclarés et historique des présidentielles de 1958 à 2022, sans sondage ni prévision.
 - [Comparer deux candidats](https://politik-eta.vercel.app/comparer-2027.html): Comparez deux candidats sujet par sujet : fraude sociale, prestations, immigration, fiscalité des patrimoines. Phrases copiées de leurs documents, avec lien et date.
+- [Brief-moi : prompt d'actualité pour agent IA](https://politik-eta.vercel.app/brief.html): Choisissez vos médias, copiez le prompt et collez-le dans Claude, ChatGPT ou Mistral : un résumé de l'actualité qui cite ses sources et montre les désaccords.
 - [Que faire ? Démarches et droits](https://politik-eta.vercel.app/demarches.html): Logement, travail, consommation, famille : vos droits, la démarche à suivre et le bon numéro, avec des phrases copiées des sites officiels.
 - [Benchmark États-Unis](https://politik-eta.vercel.app/benchmark-usa.html): Ce que font les États-Unis avec leurs données publiques : outils pour voter, suivre les dépenses ou demander l'asile, et ce qu'on peut en apprendre.
 - [Sources et données](https://politik-eta.vercel.app/donnees.html): D'où vient chaque chiffre : le registre des API, jeux de données et documents utilisés par Politik, avec leur niveau de fiabilité.

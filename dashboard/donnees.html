@@ -17,14 +17,14 @@
 <style>
 .filtres{display:flex;flex-direction:column;gap:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.chips .lab{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:var(--ink-3);margin-right:4px}
+.chips .lab{font-size:.78rem;text-transform:none;letter-spacing:.08em;font-weight:600;color:var(--ink-3);margin-right:4px}
 .chips button{font:inherit;font-size:.82rem;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);cursor:pointer}
 .chips button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .chips button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .chips .count{font-size:.84rem;color:var(--ink-3);margin-left:auto}
 .search{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);width:100%;max-width:420px}
-.type{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:5px;background:var(--surface-2);color:var(--ink-2);white-space:nowrap}
-.type.api{color:var(--c1)} .type.jeu{color:var(--c3)} .type.document{color:var(--c4)} .type.reference{color:var(--ink-3)}
+.type{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:none;padding:2px 7px;border-radius:5px;background:var(--surface-2);color:var(--ink-2);white-space:nowrap}
+.type.api{color:var(--c1)} .type.jeu{color:#2B6E50} .type.document{color:var(--c4)} .type.reference{color:var(--ink-3)}
 .pg{font-size:.8rem;color:var(--ink-3);white-space:nowrap}
 .reg td{vertical-align:top}
 .reg td.t{min-width:260px}
@@ -53,7 +53,7 @@ body.falc .reg,body.falc .hbar{font-size:1rem}
 <meta name="twitter:description" content="D'où vient chaque chiffre : le registre des API, jeux de données et documents utilisés par Politik, avec leur niveau…">
 <meta name="twitter:image" content="https://politik-eta.vercel.app/og-politik.png?v=20261021">
 <meta name="twitter:image:alt" content="Politik : comprendre les données publiques de la France. Buste de la République en caractères ASCII sur fond Bleu France.">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://politik-eta.vercel.app/#site","name":"Politik","url":"https://politik-eta.vercel.app/","inLanguage":"fr","description":"Une page par ministère, des états des lieux sourcés et des dossiers décryptés : fraude, police, cybersécurité, médias. Chaque chiffre dit d'où il vient."},{"@type":"WebPage","@id":"https://politik-eta.vercel.app/donnees.html#page","url":"https://politik-eta.vercel.app/donnees.html","name":"Sources et données : le registre complet · Politik","description":"D'où vient chaque chiffre : le registre des API, jeux de données et documents utilisés par Politik, avec leur niveau de fiabilité.","inLanguage":"fr","isPartOf":{"@id":"https://politik-eta.vercel.app/#site"},"dateModified":"2026-11-16","primaryImageOfPage":{"@type":"ImageObject","url":"https://politik-eta.vercel.app/og-politik.png?v=20261021"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://politik-eta.vercel.app/"},{"@type":"ListItem","position":2,"name":"Sources et données : le registre complet","item":"https://politik-eta.vercel.app/donnees.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://politik-eta.vercel.app/#site","name":"Politik","url":"https://politik-eta.vercel.app/","inLanguage":"fr","description":"Une page par ministère, des états des lieux sourcés et des dossiers décryptés : fraude, police, cybersécurité, médias. Chaque chiffre dit d'où il vient."},{"@type":"WebPage","@id":"https://politik-eta.vercel.app/donnees.html#page","url":"https://politik-eta.vercel.app/donnees.html","name":"Sources et données : le registre complet · Politik","description":"D'où vient chaque chiffre : le registre des API, jeux de données et documents utilisés par Politik, avec leur niveau de fiabilité.","inLanguage":"fr","isPartOf":{"@id":"https://politik-eta.vercel.app/#site"},"dateModified":"2026-12-03","primaryImageOfPage":{"@type":"ImageObject","url":"https://politik-eta.vercel.app/og-politik.png?v=20261021"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://politik-eta.vercel.app/"},{"@type":"ListItem","position":2,"name":"Sources et données : le registre complet","item":"https://politik-eta.vercel.app/donnees.html"}]}]}</script>
 <!--/SEO-->
 </head>
 <body>
@@ -66,8 +66,7 @@ body.falc .reg,body.falc .hbar{font-size:1rem}
 </nav>
 
 <header class="hero wrap">
-  <p class="eyebrow" data-t="eyebrow"></p>
-  <h1 data-t="h1"></h1>
+<h1 data-t="h1"></h1>
   <p class="lede" data-t="lede"></p>
   <div class="grid g4" style="margin-top:22px" id="kpis"></div>
   <div class="falc-badge" role="note"><span data-t="falc.badge"></span></div>

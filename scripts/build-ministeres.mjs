@@ -41,7 +41,7 @@ const css = `<style>
 .pn a{display:flex;flex-direction:column;gap:2px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);text-decoration:none;min-width:0}
 .pn a[rel=next]{text-align:right;align-items:flex-end}
 .pn a.all{justify-content:center;font-weight:700;color:var(--accent-ink);text-align:center}
-.pn small{font-size:.74rem;color:var(--ink-3);text-transform:uppercase;letter-spacing:.07em}
+.pn small{font-size:.74rem;color:var(--ink-3);text-transform:none;letter-spacing:.07em}
 .pn a:hover,.pn a:focus-visible{border-color:var(--accent-ink);outline:none}
 @media (max-width:640px){.pn{grid-template-columns:1fr 1fr}.pn a.all{grid-column:1/-1;order:3}}
 @media (max-width:640px){.hero-min{grid-template-columns:1fr}.actu li{grid-template-columns:1fr}.min-pic{width:92px;height:92px;border-radius:26px}.min-pic svg{width:54px;height:54px}}
@@ -81,7 +81,6 @@ ${nav}
 <header class="hero hero-min wrap" style="--f:${famCol}">
   <div class="min-pic" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false">${m.icone || ""}</svg></div>
   <div>
-    <p class="eyebrow">${esc(famNom)} · <a href="gouvernement.html">Le Gouvernement</a></p>
     <h1>${esc(m.nom)}</h1>
     <p class="lede">${esc(intro)}</p>
     <ul class="min-facts">

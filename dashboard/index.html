@@ -13,8 +13,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="politik.css">
-<link rel="stylesheet" href="politik.css">
-<link rel="stylesheet" href="politik.css">
 <style>
 .hero-accueil{padding-block:34px 8px}
 .hero-accueil h1{max-width:22ch;text-wrap:balance}
@@ -22,7 +20,7 @@
 .hero-accueil .cta:hover,.hero-accueil .cta:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .portes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}
 .porte{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0}
-.porte-n{margin:0;font-size:.74rem;letter-spacing:.09em;font-weight:600;color:var(--accent-ink)}
+.porte-n{display:none;margin:0;font-size:.74rem;letter-spacing:.09em;font-weight:600;color:var(--accent-ink)}
 .porte h3{margin:0;font-size:1.25rem}
 .porte-q{margin:0;color:var(--ink-2);font-size:.95rem}
 .porte-stats{list-style:none;margin:6px 0 4px;padding:0;display:grid;gap:12px}
@@ -60,7 +58,7 @@ body.falc .porte-q,body.falc .porte-stats .lab,body.falc .actu li{font-size:1rem
 .mosaique a:hover,.mosaique a:focus-visible{border-color:color-mix(in srgb,var(--f) 55%,var(--line));background:color-mix(in srgb,var(--f) 12%,var(--surface));outline:none}
 .mosaique a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .mosaique svg{width:40%;height:40%;stroke-width:2.1}
-.groupe{margin:22px 0 10px;font-size:.78rem;text-transform:uppercase;letter-spacing:.09em;font-weight:700;color:var(--ink-2);display:flex;align-items:center;gap:8px}
+.groupe{margin:22px 0 10px;font-size:.78rem;text-transform:none;letter-spacing:.09em;font-weight:700;color:var(--ink-2);display:flex;align-items:center;gap:8px}
 .groupe i{width:10px;height:10px;border-radius:50%;background:var(--f)}
 .min-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
 .min-tile{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);text-decoration:none;min-width:0}
@@ -138,7 +136,7 @@ body.falc .porte-q,body.falc .porte-stats .lab,body.falc .actu li{font-size:1rem
 .hero-accueil h1{font-weight:400;font-size:clamp(2.6rem,5.8vw,4.6rem);letter-spacing:-.045em;line-height:1;max-width:13ch}
 .hero-accueil .lede{font-size:clamp(1.05rem,1.6vw,1.2rem);line-height:1.5;max-width:46ch;margin-top:18px}
 .hero-accueil .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.hero-accueil .cta-row .cta{margin-top:0;border-radius:999px;padding:13px 24px;min-height:48px;display:inline-flex;align-items:center}
+.hero-accueil .cta-row .cta{margin-top:0;border-radius:999px;padding:14px 30px;min-height:58px;font-size:1.05rem;display:inline-flex;align-items:center}
 .hero-accueil .cta.cta-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);font-weight:700}
 .hero-accueil .cta.cta-ghost:hover,.hero-accueil .cta.cta-ghost:focus-visible{background:rgba(255,255,255,.12);outline:3px solid #fff;outline-offset:3px}
 .ticker{background:var(--surface);border-bottom:1px solid var(--line)}
@@ -146,10 +144,9 @@ body.falc .porte-q,body.falc .porte-stats .lab,body.falc .actu li{font-size:1rem
 .ticker li{display:flex;align-items:baseline;gap:10px;padding:16px 18px;border-left:1px solid var(--line-2);min-width:0}
 .ticker li:first-child{border-left:0;padding-left:0}
 .ticker b{font-family:var(--font-display);font-size:1.6rem;font-weight:400;letter-spacing:-.035em;color:var(--ink)}
-.ticker span{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;font-weight:500;color:var(--ink-3);line-height:1.25}
+.ticker span{font-family:var(--font-mono);font-size:.7rem;text-transform:none;letter-spacing:.06em;font-weight:500;color:var(--ink-3);line-height:1.25}
 main{counter-reset:rub}
 main>section>.sec-head{counter-increment:rub;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 56px;align-items:end;margin-bottom:26px}
-main>section>.sec-head:before,main>.sec-head:before{content:counter(rub,decimal-leading-zero);justify-self:start;grid-column:1/-1;display:inline-flex;align-items:center;gap:8px;padding:4px 11px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-family:var(--font-mono);font-size:.75rem;font-weight:500;letter-spacing:.06em;color:var(--ink-2);font-variant-numeric:tabular-nums}
 main>section>.sec-head,main>.sec-head{border-top:1px solid var(--line);padding-top:22px}
 main>section:first-child>.sec-head,main>.sec-head:first-child{border-top:0;padding-top:0}
 main>section>.sec-head h2{font-size:clamp(1.8rem,3.6vw,2.8rem);font-weight:400;letter-spacing:-.035em;line-height:1.06}
@@ -224,7 +221,7 @@ body.falc .intent-d,body.falc .sit-a,body.falc .pop .dl{font-size:1.05rem}
 <meta name="twitter:description" content="Une page par ministère, des sujets décryptés, des chiffres sourcés. Chaque chiffre dit d'où il vient.">
 <meta name="twitter:image" content="https://politik-eta.vercel.app/og-politik.png?v=20261021">
 <meta name="twitter:image:alt" content="Politik : comprendre les données publiques de la France. Buste de la République en caractères ASCII sur fond Bleu France.">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://politik-eta.vercel.app/#site","name":"Politik","url":"https://politik-eta.vercel.app/","inLanguage":"fr","description":"Une page par ministère, des états des lieux sourcés et des dossiers décryptés : fraude, police, cybersécurité, médias. Chaque chiffre dit d'où il vient."},{"@type":"WebPage","@id":"https://politik-eta.vercel.app/#page","url":"https://politik-eta.vercel.app/","name":"Politik : comprendre les données publiques de la France","description":"Une page par ministère, des états des lieux sourcés et des dossiers décryptés : fraude, police, cybersécurité, médias. Chaque chiffre dit d'où il vient.","inLanguage":"fr","isPartOf":{"@id":"https://politik-eta.vercel.app/#site"},"dateModified":"2026-11-16","primaryImageOfPage":{"@type":"ImageObject","url":"https://politik-eta.vercel.app/og-politik.png?v=20261021"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://politik-eta.vercel.app/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qu'est-ce que Politik ?","acceptedAnswer":{"@type":"Answer","text":"Un site qui rassemble des données publiques sur le Gouvernement, l'argent public, les médias, la police et la cybersécurité. Chaque chiffre est donné avec sa source."}},{"@type":"Question","name":"D'où viennent les données ?","acceptedAnswer":{"@type":"Answer","text":"De data.gouv.fr, de l'Insee, de la Cour des comptes, des ministères et d'autres sites officiels. Le registre des sources liste chaque jeu de données utilisé."}},{"@type":"Question","name":"Comment savoir si un chiffre est fiable ?","acceptedAnswer":{"@type":"Answer","text":"Chaque chiffre porte une pastille : V pour publié par l'institution, S pour relayé par une source secondaire, D pour une déclaration ou une annonce, A pour à vérifier."}},{"@type":"Question","name":"Politik peut-il m'aider dans une démarche ?","acceptedAnswer":{"@type":"Answer","text":"Il vous oriente vers la bonne page officielle et copie ce qu'elle dit, avec sa date. Ce n'est ni un service de l'État ni un avis juridique : ouvrez toujours le lien avant d'agir."}},{"@type":"Question","name":"Les textes prennent-ils parti ?","acceptedAnswer":{"@type":"Answer","text":"Ils attribuent chaque déclaration à son auteur, donnent la date et la source, et signalent ce que les sources ne disent pas."}},{"@type":"Question","name":"À quelle fréquence le site est-il mis à jour ?","acceptedAnswer":{"@type":"Answer","text":"Les données chiffrées automatiques sont relancées tous les deux jours. Les actualités des ministères sont relues sur leurs sites officiels."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://politik-eta.vercel.app/#site","name":"Politik","url":"https://politik-eta.vercel.app/","inLanguage":"fr","description":"Une page par ministère, des états des lieux sourcés et des dossiers décryptés : fraude, police, cybersécurité, médias. Chaque chiffre dit d'où il vient."},{"@type":"WebPage","@id":"https://politik-eta.vercel.app/#page","url":"https://politik-eta.vercel.app/","name":"Politik : comprendre les données publiques de la France","description":"Une page par ministère, des états des lieux sourcés et des dossiers décryptés : fraude, police, cybersécurité, médias. Chaque chiffre dit d'où il vient.","inLanguage":"fr","isPartOf":{"@id":"https://politik-eta.vercel.app/#site"},"dateModified":"2026-12-03","primaryImageOfPage":{"@type":"ImageObject","url":"https://politik-eta.vercel.app/og-politik.png?v=20261021"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://politik-eta.vercel.app/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qu'est-ce que Politik ?","acceptedAnswer":{"@type":"Answer","text":"Un site qui rassemble des données publiques sur le Gouvernement, l'argent public, les médias, la police et la cybersécurité. Chaque chiffre est donné avec sa source."}},{"@type":"Question","name":"D'où viennent les données ?","acceptedAnswer":{"@type":"Answer","text":"De data.gouv.fr, de l'Insee, de la Cour des comptes, des ministères et d'autres sites officiels. Le registre des sources liste chaque jeu de données utilisé."}},{"@type":"Question","name":"Comment savoir si un chiffre est fiable ?","acceptedAnswer":{"@type":"Answer","text":"Chaque chiffre porte une pastille : V pour publié par l'institution, S pour relayé par une source secondaire, D pour une déclaration ou une annonce, A pour à vérifier."}},{"@type":"Question","name":"Politik peut-il m'aider dans une démarche ?","acceptedAnswer":{"@type":"Answer","text":"Il vous oriente vers la bonne page officielle et copie ce qu'elle dit, avec sa date. Ce n'est ni un service de l'État ni un avis juridique : ouvrez toujours le lien avant d'agir."}},{"@type":"Question","name":"Les textes prennent-ils parti ?","acceptedAnswer":{"@type":"Answer","text":"Ils attribuent chaque déclaration à son auteur, donnent la date et la source, et signalent ce que les sources ne disent pas."}},{"@type":"Question","name":"À quelle fréquence le site est-il mis à jour ?","acceptedAnswer":{"@type":"Answer","text":"Les données chiffrées automatiques sont relancées tous les deux jours. Les actualités des ministères sont relues sur leurs sites officiels."}}]}]}</script>
 <!--/SEO-->
 </head>
 <body>
@@ -238,12 +235,9 @@ body.falc .intent-d,body.falc .sit-a,body.falc .pop .dl{font-size:1.05rem}
 
 <header class="hero hero-accueil wrap">
   <div class="hero-txt">
-    <p class="eyebrow"><span data-t="eyebrow"></span> <a class="ast" href="#methode-section" aria-label="Voir la neutralité et la méthode" title="Neutralité et méthode">*</a></p>
     <h1 data-t="h1"></h1>
     <p class="lede" data-t="lede"></p>
-    <a class="od-badge" href="https://www.data.gouv.fr/" target="_blank" rel="noopener" id="od-badge" hidden><span class="od-dot" aria-hidden="true"></span><span id="od-txt"></span></a>
-    <ul class="hero-chips" id="chips" hidden></ul>
-    <div class="cta-row"><a class="cta" href="#que-faire" data-t="cta"></a><a class="cta cta-ghost" href="#ministeres" data-t="cta2"></a></div>
+    <div class="cta-row"><a class="cta" href="brief.html" data-t="cta"></a><a class="cta cta-ghost" href="#que-faire" data-t="cta2"></a></div>
   </div>
   <div class="hero-illu" aria-hidden="true"><video id="hero-video" autoplay muted loop playsinline preload="auto" poster="video/mariane-ascii-poster.jpg" width="720" height="962"><source src="video/mariane-ascii.mp4" type="video/mp4"></video></div>
 </header>
@@ -274,6 +268,7 @@ body.falc .intent-d,body.falc .sit-a,body.falc .pop .dl{font-size:1.05rem}
 <footer class="wrap"><p data-t="footer"></p></footer>
 
 <script src="gouvernement.js"></script>
+<script src="flux.js"></script>
 <script src="donnees.js"></script>
 <script src="pratique.js"></script>
 <script src="populaires.js"></script>
@@ -287,16 +282,16 @@ const lvl=k=>`<span class="lvl lvl-${k}">${k}</span>`;
 const TXT={
   eyebrow:{etat:"Données publiques · sources officielles · aucun parti pris", falc:"Les infos publiques, avec leur source"},
   h1:{etat:"Comprendre les données publiques de la France", falc:"Comprendre les infos publiques de la France"},
-  lede:{etat:"Politik réunit les données ouvertes de data.gouv.fr et les publications des sites officiels.", falc:"Politik utilise les données ouvertes de l'État (data.gouv.fr).<br>Chaque chiffre dit d'où il vient.<br>Choisissez un ministère ou un sujet."},
-  cta:{etat:"Que puis-je faire ?", falc:"Que puis-je faire ?"},
-  cta2:{etat:"Voir les ministères", falc:"Voir les ministères"},
+  lede:{etat:"Chaque chiffre dit d'où il vient, et chaque média dit à qui il appartient.", falc:"Politik utilise les données ouvertes de l'État (data.gouv.fr).<br>Chaque chiffre dit d'où il vient.<br>Choisissez un ministère ou un sujet."},
+  cta:{etat:"Brief-moi, l'actualité en un clic", falc:"Brief-moi : les infos du jour"},
+  cta2:{etat:"Que puis-je faire ?", falc:"Que puis-je faire ?"},
   "s.qf.h":{etat:"Que voulez-vous faire ?", falc:"Que voulez-vous faire ?"},
-  "s.qf.p":{etat:"Quatre façons d'utiliser Politik. Choisissez celle qui vous ressemble : chaque porte mène à des sources officielles, jamais à un avis.", falc:"Choisissez une porte."},
+  "s.qf.p":{etat:"Chaque porte mène à des sources officielles, jamais à un avis.", falc:"Choisissez une porte."},
   "s.sit.h":{etat:"Votre situation de tous les jours", falc:"Votre situation"},
   "s.sit.p":{etat:"Logement, travail, consommation, famille : ce que dit la source officielle et la démarche pour agir.", falc:"Logement, travail, achats, famille."},
   "sit.tous":{etat:"Voir tous les droits, démarches et numéros →", falc:"Tout voir →"},
   "s.pop.h":{etat:"Ce que les Français consultent le plus", falc:"Ce que les gens regardent le plus"},
-  "s.pop.p":{etat:"Les fiches les plus lues sur service-public.gouv.fr et les jeux de données les plus téléchargés sur data.gouv.fr, relevés sur les sites eux-mêmes.", falc:"Les pages les plus lues. Les fichiers les plus téléchargés."},
+  "s.pop.p":{etat:"Les fiches et les jeux de données les plus consultés sur les sites officiels.", falc:"Les pages les plus lues. Les fichiers les plus téléchargés."},
   "s.portes.h":{etat:"États des lieux", falc:"États des lieux"},
   "s.portes.p":{etat:"Trois chiffres à retenir par sujet, chacun avec son niveau de confiance.", falc:"Chaque carte montre 3 chiffres.<br>Le bouton ouvre la page complète."},
   "s.min.h":{etat:"Choisissez un ministère", falc:"Choisissez un ministère"},
@@ -310,8 +305,8 @@ const TXT={
   "s.dos.h":{etat:"Un cas précis, étudié de près", falc:"Les dossiers"},
   "s.dos.p":{etat:"Qui possède les médias ? Que s'est-il passé le 17 octobre ? Ces dossiers évoluent plus vite que les grands sujets.", falc:"Des pages sur un cas précis."},
   "dos.note":{etat:"Un dossier ne remplace pas la page d'un ministère : il suit un seul cas, de près.", falc:"Un dossier suit un cas précis. Il change plus vite."},
-  "s.actu.h":{etat:"Ce que les sites officiels viennent de publier", falc:"Les nouvelles officielles"},
-  "s.actu.p":{etat:"Chaque ligne porte sa date, sa source et le lien vers la page d'origine.", falc:"Chaque nouvelle a une date et un lien."},
+  "s.actu.h":{etat:"Ce que la presse publie aujourd'hui", falc:"Les nouvelles du jour"},
+  "s.actu.p":{etat:"Les derniers titres de chaque média, avec son propriétaire.", falc:"Un titre par média, avec son nom."},
   "s.methode.h":{etat:"Neutralité et méthode", falc:"Comment on travaille"},
   "s.methode.p":{etat:"Une pastille sur chaque chiffre dit d'où il vient.", falc:"Chaque chiffre a une pastille."},
   footer:{etat:"Politik · données publiques, textes attribués, niveaux de confiance V, S, D, A.", falc:"Politik · infos publiques, avec la source."}
@@ -357,6 +352,7 @@ const METHODE=[
  ["A",{etat:"Chiffre cité sans source retrouvée.",falc:"Chiffre sans source."}]
 ];
 const dateCourte=d=>{const m=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."],p=d.split("-");return (+p[2])+" "+m[+p[1]-1];};
+const heureFr=d=>{const t=new Date(d),n=new Date(),m=t.toLocaleString('fr-FR',{timeZone:'Europe/Paris',hour:'2-digit',minute:'2-digit'}).replace(':',' h ');return t.toDateString()===n.toDateString()?"Aujourd'hui, "+m:dateLong(d.slice(0,10))+", "+m};
 const dateLong=d=>{const m=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"],p=d.split("-");return (+p[2]===1?"1er":+p[2])+" "+m[+p[1]-1]+" "+p[0];};
 const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[’']/g," ").replace(/\s+/g," ").trim();
 let MIN_IDX=[];
@@ -398,18 +394,20 @@ function render(){
   $("#switch").innerHTML=PAGE_LEVELS.map(k=>`<button type="button" aria-pressed="${k===L}" data-level="${k}">${LEVEL_NAMES[k]}</button>`).join("");
   const G=window.GOUV||{ministeres:[],autres_acteurs:[],actualites:[]};
   const FAM={regalien:["Pouvoirs régaliens","var(--c1)"],economie:["Économie et travail","var(--c2)"],territoires:["Territoires et transitions","var(--c3)"],societe:["Société","var(--c4)"],autres:["Autres acteurs","var(--c5)"]};
+  const FX=window.FLUX||{medias:{},catalogue:[],familles:{}}; const nbMedias=Object.values(FX.medias).filter(m=>m.articles&&m.articles.length).length;
   const tous=G.ministeres.concat(G.autres_acteurs); const releves=tous.filter(m=>m.verifie_le).length;
-  $("#chips").innerHTML=[[G.ministeres.length,L==="falc"?"ministères":"ministères"],[releves+" / "+tous.length,L==="falc"?"relus sur leur site":"relus sur leur site officiel"],[G.actualites.length,L==="falc"?"nouvelles vérifiées":"actualités vérifiées"]].map(c=>`<li><b>${c[0]}</b><span>${c[1]}</span></li>`).join("");
+  if($("#chips")) $("#chips").innerHTML=[[G.ministeres.length,L==="falc"?"ministères":"ministères"],[releves+" / "+tous.length,L==="falc"?"relus sur leur site":"relus sur leur site officiel"],[nbMedias,L==="falc"?"médias lus chaque jour":"médias lus chaque jour"]].map(c=>`<li><b>${c[0]}</b><span>${c[1]}</span></li>`).join("");
   $("#min-groupes").innerHTML=["regalien","economie","territoires","societe","autres"].map(f=>{const L2=tous.filter(m=>m.famille===f); if(!L2.length) return ""; return `<h3 class="groupe" style="--f:${FAM[f][1]}"><i></i>${FAM[f][0]}</h3><div class="min-grid">${L2.map(m=>`<a class="min-tile" href="ministere-${esc(m.id)}.html" style="--f:${FAM[f][1]}" data-mots="${esc((m.nom||"").toLowerCase())}"><span class="pic"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">${m.icone}</svg></span><b>${esc(m.court)}</b><span class="who">${esc(m.ministre||"")}</span><span class="st ${m.verifie_le?"ok":""}">${m.verifie_le?(L==="falc"?"Relu":"Relu le "+esc(dateCourte(m.verifie_le))):(L==="falc"?"À relire":"À relire")}</span></a>`).join("")}</div>`;}).join("");
   const R=(window.REGISTRE&&window.REGISTRE.entrees)||[]; const od=new Set(R.filter(e=>(e.type==="jeu"||e.type==="api")&&/data\.gouv\.fr/.test((e.url||"")+" "+(e.producteur||""))).map(e=>e.titre)).size;
-  $("#od-txt").innerHTML=L==="falc"?`<b>Open data</b> : ${od?od+" jeux de données":"des jeux de données"} de data.gouv.fr`:`<b>Open data</b> : ${od?od+" jeux de données et API":"des jeux de données"} de data.gouv.fr utilisés sur ce site`;
-  $("#ticker").innerHTML=[[G.ministeres.length,L==="falc"?"ministères":"ministères"],[releves+"/"+tous.length,L==="falc"?"relus sur leur site":"relus sur leur site officiel"],[G.actualites.length,L==="falc"?"nouvelles vérifiées":"actualités vérifiées"],[od||"—",L==="falc"?"jeux de données ouverts":"jeux de données ouverts"]].map(c=>`<li><b class="num">${c[0]}</b><span>${c[1]}</span></li>`).join("");
+  if($("#od-txt")) $("#od-txt").innerHTML=L==="falc"?`<b>Open data</b> : ${od?od+" jeux de données":"des jeux de données"} de data.gouv.fr`:`<b>Open data</b> : ${od?od+" jeux de données et API":"des jeux de données"} de data.gouv.fr utilisés sur ce site`;
+  $("#ticker").innerHTML=[[G.ministeres.length,L==="falc"?"ministères":"ministères"],[releves+"/"+tous.length,L==="falc"?"relus sur leur site":"relus sur leur site officiel"],[nbMedias,L==="falc"?"médias lus chaque jour":"médias lus chaque jour"],[od||"—",L==="falc"?"jeux de données ouverts":"jeux de données ouverts"]].map(c=>`<li><b class="num">${c[0]}</b><span>${c[1]}</span></li>`).join("");
   renderPratique(); indexMin(); const q=$("#min-q"); q.placeholder=pick(TXT["min.ph"]); filtrerMin();
   const porte=(p,i,tot,dossier)=>`<article class="porte${dossier?" dossier":""}" id="${p.id}"><p class="porte-n">${dossier?(L==="falc"?"Dossier":"Dossier"):(i+1)+" / "+tot}</p><h3>${pick(p.t)}</h3><p class="porte-q">${pick(p.q)}</p><ul class="porte-stats">${p.stats.map(s=>`<li><span class="num">${s[0]}</span><span class="lab">${pick(s[1])} ${lvl(s[2])}</span></li>`).join("")}</ul><a class="porte-btn" href="${p.href}">${pick(p.btn)} <span aria-hidden="true">→</span></a><p class="src">${esc(p.src)}</p></article>`;
   $("#portes").innerHTML=ETATS.map((p,i)=>porte(p,i,ETATS.length,false)).join("");
   $("#dossiers-grid").innerHTML=DOSSIERS.map((p,i)=>porte(p,i,DOSSIERS.length,true)).join("");
-  const acts=G.actualites.slice().sort((a,b)=>a.date<b.date?1:-1).slice(0,5);
-  $("#actu").innerHTML=acts.length?acts.map(a=>`<li><time datetime="${a.date}">${dateLong(a.date)}</time><span><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titre)}</a><span class="by">${esc(a.source)} ${lvl(a.niveau||"V")}</span></span></li>`).join(""):`<li>Aucune actualité vérifiée pour le moment.</li>`;
+  const une=(FX.catalogue||[]).map(c=>{const a=((FX.medias[c.id]||{}).articles||[])[0]; return a?{nom:c.nom,fam:(FX.familles||{})[c.famille]||"",t:a.t,u:a.u,d:a.d}:null;}).filter(Boolean).sort((a,b)=>a.d<b.d?1:-1).slice(0,6);
+  const frais=une.length&&(Date.now()-new Date(FX.lu_le).getTime())<5*864e5;
+  $("#actu").innerHTML=frais?une.map(a=>`<li><time datetime="${esc(a.d)}">${heureFr(a.d)}</time><span><a href="${esc(a.u)}" target="_blank" rel="noopener">${esc(a.t)}</a><span class="by">${esc(a.nom)}${a.fam.indexOf(a.nom)===0?"":" · "+esc(a.fam)} ${lvl("S")}</span></span></li>`).join("")+`<li class="actu-suite"><span></span><a class="porte-btn" href="brief.html">${L==="falc"?"Faire mon brief":"Faire mon brief avec tous les médias"}</a></li>`:`<li><span></span><span>Les titres du jour reviennent dès la prochaine lecture des flux. <a href="brief.html">Ouvrir Brief-moi</a></span></li>`;
   $("#methode").innerHTML=METHODE.map(m=>`<li>${lvl(m[0])} <span>${pick(m[1])}</span></li>`).join("");
 }
 ["input","search","change","keyup"].forEach(ev=>$("#min-q").addEventListener(ev,filtrerMin));

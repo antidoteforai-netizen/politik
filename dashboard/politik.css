@@ -2,7 +2,7 @@
    Mêmes jetons que index.html (qui garde son CSS inline pour rester auto-contenu). */
 :root{
   --paper:#F1F2F5; --surface:#FFFFFF; --surface-2:#F7F8FA;
-  --ink:#141A2B; --ink-2:#4A5367; --ink-3:#7C8498; --line:#DADEE6; --line-2:#EBEDF2;
+  --ink:#141A2B; --ink-2:#4A5367; --ink-3:#5B6377; --line:#DADEE6; --line-2:#EBEDF2;
   --accent:#2F5BC9; --accent-ink:#1E3E92; --accent-soft:#E5EBFA;
   --c1:#2F5BC9; --c2:#C8622A; --c3:#3A8F6A; --c4:#8A4FB8; --c5:#A8921E;
   --trou:#B7482E; --trou-soft:#FBEDE8;
@@ -41,7 +41,7 @@ h2{font-size:clamp(1.35rem,2.4vw,1.7rem);font-weight:600;letter-spacing:-.01em}
 h3{font-size:1.05rem;font-weight:600}
 p{margin:0}
 .wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.eyebrow{font-size:.74rem;text-transform:uppercase;letter-spacing:.09em;color:var(--ink-3);font-weight:600}
+.eyebrow{font-size:.74rem;text-transform:none;letter-spacing:.09em;color:var(--ink-3);font-weight:600}
 .muted{color:var(--ink-2)} .small{font-size:.86rem} .num{font-variant-numeric:tabular-nums}
 .nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:14px;padding-block:10px}
@@ -71,7 +71,7 @@ section{padding-block:34px;border-top:1px solid var(--line)}
 .nedit{font-size:.84rem;color:var(--ink-2);background:var(--surface-2);border-left:3px solid var(--line);padding:8px 12px;border-radius:0 6px 6px 0}
 .nedit b{color:var(--ink)}
 .tile{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.tile .kind{font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:var(--accent-ink)}
+.tile .kind{font-size:.74rem;text-transform:none;letter-spacing:.08em;font-weight:600;color:var(--accent-ink)}
 .tile .val{font-family:var(--font-display);font-size:2.3rem;font-weight:600;letter-spacing:-.02em;line-height:1;margin-top:4px}
 .tile .val small{font-size:1rem;font-weight:500;color:var(--ink-2);margin-left:4px}
 .tile .def{color:var(--ink-2);font-size:.9rem}
@@ -80,7 +80,7 @@ section{padding-block:34px;border-top:1px solid var(--line)}
 .tbl{overflow-x:auto;margin-top:8px}
 table{border-collapse:collapse;width:100%;font-size:.86rem}
 th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line-2);vertical-align:top}
-th{font-weight:600;color:var(--ink-2);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+th{font-weight:600;color:var(--ink-2);font-size:.78rem;text-transform:none;letter-spacing:.06em}
 td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .chart{position:relative;width:100%;min-width:0}
 .chart svg{display:block;width:100%;height:auto;overflow:visible;font-family:var(--font-text)}
@@ -143,7 +143,6 @@ header.hero h1{font-size:clamp(2.3rem,5vw,3.8rem)}
 strong,b{font-weight:600}
 main{counter-reset:rub}
 main>section>.sec-head,main>.sec-head{counter-increment:rub;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 56px;align-items:end;margin-bottom:28px}
-main>section>.sec-head:before,main>.sec-head:before{content:counter(rub,decimal-leading-zero);justify-self:start;grid-column:1/-1;display:inline-flex;align-items:center;gap:8px;padding:4px 11px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-family:var(--font-mono);font-size:.75rem;font-weight:500;letter-spacing:.06em;color:var(--ink-2);font-variant-numeric:tabular-nums}
 main>section>.sec-head,main>.sec-head{border-top:1px solid var(--line);padding-top:22px}
 main>section:first-child>.sec-head,main>.sec-head:first-child{border-top:0;padding-top:0}
 main>section>.sec-head h2,main>.sec-head h2{font-size:clamp(1.6rem,3.2vw,2.5rem)}
@@ -163,3 +162,12 @@ body.falc .eyebrow,body.falc .subbar-label,body.falc .tile .lab{font-family:var(
 @media (max-width:760px){.cta-cmp{grid-template-columns:minmax(0,1fr)}.cta-cmp .btn{justify-self:start}}
 .cta-cmp h3{font-size:1.5rem;margin:4px 0 10px}
 .cmp-feat{margin:0;padding-left:18px;display:grid;gap:4px;max-width:60ch}
+
+.switch button,.nav .mega-list button,.nav .mega-list>li>a{min-height:44px}
+html .switch button{min-height:44px}
+html .sous-sommaire a{min-height:44px;display:inline-flex;align-items:center}
+/* cibles de 44 px pour les boutons et le menu, à 1440 et à 390 px (mesuré le 2026-12-04) */
+html .switch button,html .nav a,html .nav .brand,html .brand{min-height:44px;display:inline-flex;align-items:center}
+html .gov-filtres button,html .filtres button,html .chips button{min-height:44px}
+html main summary,html .subbar a,html .subbar button,html .nav li>a{min-height:44px;display:inline-flex;align-items:center}
+html main details>summary{display:flex}

@@ -14,7 +14,7 @@
     ".eg-ribbon i{flex:1;background:var(--f)}",
     ".eg-titre{grid-column:1/-1;margin:2px 0 2px;font-family:var(--font-display);font-size:clamp(1.15rem,2.3vw,1.6rem);line-height:1.28;font-weight:400;color:var(--ink);max-width:62ch;text-wrap:balance}",
     ".eg-titre:before{content:\"\\201C\";display:block;font-size:2.4em;line-height:.6;color:var(--accent);margin-bottom:6px}",
-    ".eg-label{display:flex;align-items:center;gap:8px;margin:0 0 14px;font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;font-weight:500;color:var(--ink-2)}",
+    ".eg-label{display:flex;align-items:center;gap:8px;margin:0 0 14px;font-family:var(--font-mono);font-size:.72rem;text-transform:none;letter-spacing:.06em;font-weight:500;color:var(--ink-2)}",
     ".eg-label:before{content:\"\";width:8px;height:8px;border-radius:50%;background:var(--accent)}",
     ".eg-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:14px 12px}",
     ".eg-tile{display:flex;flex-direction:column;align-items:center;gap:8px;width:92px;text-decoration:none;color:var(--ink);text-align:center}",
@@ -28,7 +28,7 @@
     ".eg-news li{display:grid;grid-template-columns:54px 1fr;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line-2);border-radius:14px;background:var(--surface);font-size:.9rem;line-height:1.35}",
     ".eg-date{display:flex;flex-direction:column;align-items:center;justify-content:center;width:54px;height:54px;border-radius:12px;background:color-mix(in srgb,var(--f) 14%,var(--surface));color:var(--f);border:1px solid color-mix(in srgb,var(--f) 30%,var(--line));font-family:var(--font-display);line-height:1}",
     ".eg-date b{font-size:1.35rem;font-weight:700}",
-    ".eg-date span{font-size:.66rem;text-transform:uppercase;letter-spacing:.06em;margin-top:3px;font-weight:600}",
+    ".eg-date span{font-size:.66rem;text-transform:none;letter-spacing:.06em;margin-top:3px;font-weight:600}",
     ".eg-news a{color:var(--ink);text-decoration-color:var(--line);text-underline-offset:2px;font-weight:500}",
     ".eg-news a:hover{text-decoration-color:var(--accent)}",
     ".eg-src{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:.76rem;color:var(--ink-3);margin-top:3px}",
@@ -46,6 +46,7 @@
   function dateBloc(d) { var m = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]; var p = d.split("-"); return '<span class="eg-date" aria-hidden="true"><b>' + (+p[2]) + "</b><span>" + m[+p[1] - 1] + "</span></span>"; }
   function news() {
     return G.actualites.filter(function (a) { return (a.pages || []).indexOf(key) >= 0 || a.ministeres.some(function (id) { return ids.indexOf(id) >= 0; }); })
+      .filter(function (a) { return Date.now() - new Date(a.date).getTime() < 30 * 864e5; })
       .sort(function (a, b) { return a.date < b.date ? 1 : -1; }).slice(0, 3);
   }
   function build() {
@@ -54,7 +55,7 @@
     var tiles = shown.map(function (id) { var m = byId[id]; if (!m) return ""; return '<li><a class="eg-tile" href="ministere-' + esc(id) + '.html" style="--f:' + FAM[m.famille] + '" title="' + esc(m.nom) + '"><span class="eg-ico"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">' + m.icone + '</svg></span><span class="eg-nom">' + esc(m.court) + "</span></a></li>"; }).join("");
     if (extra > 0) tiles += '<li><a class="eg-tile eg-plus" href="gouvernement.html"><span class="eg-ico">+' + extra + '</span><span class="eg-nom">' + (falc ? "Voir tous" : "Tous les ministères") + "</span></a></li>";
     var n = news();
-    var items = n.length ? '<ul class="eg-news">' + n.map(function (a) { var m0 = byId[(a.ministeres || [])[0]] || { famille: "autres" }; return '<li style="--f:' + FAM[m0.famille] + '">' + dateBloc(a.date) + '<span><a href="' + esc(a.url) + '" target="_blank" rel="noopener"><span class="sr-only">' + esc(dateCourte(a.date)) + " : </span>" + esc(a.titre) + '</a><span class="eg-src">' + esc(a.source) + ' <span class="lvl lvl-' + esc(a.niveau || "V") + '">' + esc(a.niveau || "V") + "</span></span></span></li>"; }).join("") + "</ul>" : '<p class="eg-empty">' + (falc ? "Pas encore de nouvelle vérifiée." : "Aucune actualité vérifiée sur un site officiel pour le moment.") + "</p>";
+    var items = n.length ? '<ul class="eg-news">' + n.map(function (a) { var m0 = byId[(a.ministeres || [])[0]] || { famille: "autres" }; return '<li style="--f:' + FAM[m0.famille] + '">' + dateBloc(a.date) + '<span><a href="' + esc(a.url) + '" target="_blank" rel="noopener"><span class="sr-only">' + esc(dateCourte(a.date)) + " : </span>" + esc(a.titre) + '</a><span class="eg-src">' + esc(a.source) + ' <span class="lvl lvl-' + esc(a.niveau || "V") + '">' + esc(a.niveau || "V") + "</span></span></span></li>"; }).join("") + "</ul>" : '<p class="eg-empty">' + (falc ? "Pas de nouvelle récente. <a href=\"brief.html\">Les infos du jour</a>" : "Aucune publication officielle récente relevée. <a href=\"brief.html\">Les titres du jour dans la presse</a>") + "</p>";
     var ribbon = '<div class="eg-ribbon" aria-hidden="true">' + shown.map(function (id) { var m = byId[id]; return m ? '<i style="--f:' + FAM[m.famille] + '"></i>' : ""; }).join("") + "</div>";
     var mt = document.querySelector('meta[name="eg-titre"]'); var titre = mt && mt.content ? '<h2 class="eg-titre">' + esc(mt.content) + "</h2>" : "";
     return ribbon + titre + '<div class="eg-min"><p class="eg-label">' + (falc ? "Les ministères" : "Ministères concernés") + '</p><ul class="eg-list">' + tiles + '</ul></div><div class="eg-actu"><p class="eg-label">' + (falc ? "Les nouvelles" : "Actualité en bref") + "</p>" + items + '<a class="eg-all" href="gouvernement.html#actualites">' + (falc ? "Toutes les nouvelles" : "Toute l'actualité") + "</a></div>";
@@ -64,7 +65,7 @@
     var host = document.querySelector("header.hero") || document.querySelector("main"); if (!host || !ids.length) return;
     var st = document.createElement("style"); st.textContent = CSS; document.head.appendChild(st);
     var box = document.createElement("section"); box.className = "eg"; box.setAttribute("aria-label", "Ministères concernés et actualité en bref");
-    host.insertBefore(box, host.firstChild); box.innerHTML = build();
+    host.appendChild(box); box.style.marginTop = "28px"; box.innerHTML = build();
     new MutationObserver(function () { box.innerHTML = build(); }).observe(document.body, { attributes: true, attributeFilter: ["class"] });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();

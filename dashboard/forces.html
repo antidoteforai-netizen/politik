@@ -64,12 +64,12 @@
 .todo{display:grid;gap:6px}
 .todo label{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:start;padding:8px 10px;border:1px solid var(--line-2);border-radius:8px;font-size:.9rem;cursor:pointer}
 .todo input{margin-top:4px;accent-color:var(--accent)}
-.todo .pr{font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);white-space:nowrap}
+.todo .pr{font-size:.74rem;text-transform:none;letter-spacing:.06em;color:var(--ink-3);white-space:nowrap}
 .todo label.done{opacity:.55;text-decoration:line-through}
 .prog{height:8px;background:var(--surface-2);border-radius:999px;overflow:hidden;margin:8px 0 12px}
 .prog i{display:block;height:100%;background:var(--c3);width:0;transition:width .3s}
 .link{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit}
-.link .kind{font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:var(--accent-ink)}
+.link .kind{font-size:.74rem;text-transform:none;letter-spacing:.08em;font-weight:600;color:var(--accent-ink)}
 .link:hover h3{color:var(--accent-ink)}
 .tip{position:fixed;z-index:20;background:var(--ink);color:var(--paper);font-size:.8rem;padding:6px 9px;border-radius:6px;pointer-events:none;max-width:260px}
 .obs{font-size:.86rem}
@@ -96,7 +96,7 @@ body.falc .hbar,body.falc .obs,body.falc .todo label,body.falc .leg{font-size:1r
 <meta name="twitter:description" content="Suicides, soutien psychologique, diplôme, salaire, violences et blessés en manifestation : les chiffres de la police…">
 <meta name="twitter:image" content="https://politik-eta.vercel.app/og-politik.png?v=20261021">
 <meta name="twitter:image:alt" content="Politik : comprendre les données publiques de la France. Buste de la République en caractères ASCII sur fond Bleu France.">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://politik-eta.vercel.app/#site","name":"Politik","url":"https://politik-eta.vercel.app/","inLanguage":"fr","description":"Une page par ministère, des états des lieux sourcés et des dossiers décryptés : fraude, police, cybersécurité, médias. Chaque chiffre dit d'où il vient."},{"@type":"WebPage","@id":"https://politik-eta.vercel.app/forces.html#page","url":"https://politik-eta.vercel.app/forces.html","name":"Police et gendarmerie : chiffres et sources · Politik","description":"Suicides, soutien psychologique, diplôme, salaire, violences et blessés en manifestation : les chiffres de la police et de la gendarmerie, avec leurs sources.","inLanguage":"fr","isPartOf":{"@id":"https://politik-eta.vercel.app/#site"},"dateModified":"2026-11-16","primaryImageOfPage":{"@type":"ImageObject","url":"https://politik-eta.vercel.app/og-politik.png?v=20261021"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://politik-eta.vercel.app/"},{"@type":"ListItem","position":2,"name":"États des lieux","item":"https://politik-eta.vercel.app/index.html#etats"},{"@type":"ListItem","position":3,"name":"Police et gendarmerie : chiffres et sources","item":"https://politik-eta.vercel.app/forces.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://politik-eta.vercel.app/#site","name":"Politik","url":"https://politik-eta.vercel.app/","inLanguage":"fr","description":"Une page par ministère, des états des lieux sourcés et des dossiers décryptés : fraude, police, cybersécurité, médias. Chaque chiffre dit d'où il vient."},{"@type":"WebPage","@id":"https://politik-eta.vercel.app/forces.html#page","url":"https://politik-eta.vercel.app/forces.html","name":"Police et gendarmerie : chiffres et sources · Politik","description":"Suicides, soutien psychologique, diplôme, salaire, violences et blessés en manifestation : les chiffres de la police et de la gendarmerie, avec leurs sources.","inLanguage":"fr","isPartOf":{"@id":"https://politik-eta.vercel.app/#site"},"dateModified":"2026-12-03","primaryImageOfPage":{"@type":"ImageObject","url":"https://politik-eta.vercel.app/og-politik.png?v=20261021"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://politik-eta.vercel.app/"},{"@type":"ListItem","position":2,"name":"États des lieux","item":"https://politik-eta.vercel.app/index.html#etats"},{"@type":"ListItem","position":3,"name":"Police et gendarmerie : chiffres et sources","item":"https://politik-eta.vercel.app/forces.html"}]}]}</script>
 <!--/SEO-->
 </head>
 <body>
@@ -109,8 +109,7 @@ body.falc .hbar,body.falc .obs,body.falc .todo label,body.falc .leg{font-size:1r
 </nav>
 
 <header class="hero wrap">
-  <p class="eyebrow" data-t="eyebrow"></p>
-  <h1 data-t="h1"></h1>
+<h1 data-t="h1"></h1>
   <p class="lede" data-t="lede"></p>
   <p class="dl-wrap"><a class="dl-btn" href="telechargements/politik-police-gendarmerie-infographie.pdf" download><span aria-hidden="true">↓</span> <span data-t="dl.label"></span></a><span class="dl-meta" data-t="dl.meta"></span></p>
   <div class="aide" role="note"><b>3114</b><span data-t="aide"></span></div>

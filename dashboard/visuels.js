@@ -23,7 +23,7 @@
     ".entcard img{width:64px;height:64px;object-fit:cover;border:1px solid var(--line);background:#fff}",
     ".entcard img.personne{border-radius:50%}.entcard img.logo{border-radius:12px;object-fit:contain;padding:4px}",
     ".entcard b{display:block;font-family:var(--font-display);font-size:1rem;line-height:1.2}",
-    ".entcard .t{font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--accent-ink);font-weight:600}",
+    ".entcard .t{font-size:.7rem;text-transform:none;letter-spacing:.08em;color:var(--accent-ink);font-weight:600}",
     ".entcard p{margin:4px 0 0;font-size:.84rem;color:var(--ink-2);line-height:1.35}",
     ".entcard a{font-size:.82rem}",
     ".entcard .cr{grid-column:1/-1;font-size:.72rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:8px;line-height:1.3}",
